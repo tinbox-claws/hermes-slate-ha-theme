@@ -1,18 +1,53 @@
+# Hermes Slate (Ember palette, Show v9) — browser parity with echod's Ember skin.
+# Target repo: tinbox-claws/hermes-slate-ha-theme (themes/hermes-slate.yaml)
 hermes_slate:
-  primary-color: "#6fb6ff"
-  accent-color: "#6fb6ff"
-  primary-background-color: "#0e1a30"
-  secondary-background-color: "#0e1a30"
-  card-background-color: "#202c42"
-  ha-card-background: "#202c42"
-  card-background-color-alt: "#202c42"
-  primary-text-color: "#fbf5e6"
-  text-primary-color: "#fbf5e6"
-  secondary-text-color: "#cdd3e0"
-  divider-color: "#2f4266"
-  ha-card-border-color: "#2f4266"
-  ha-card-border-width: "1px"
-  ha-card-border-radius: "18px"
-  state-icon-active-color: "#f4c45a"
-  state-light-on-color: "#f4c45a"
-  state-active-color: "#f4c45a"
+  modes:
+    dark:
+      # Core Ember surfaces
+      primary-background-color: "#0c0a09"
+      secondary-background-color: "#161210"
+      card-background-color: "#241e1b"
+      ha-card-background: "#241e1b"
+      ha-card-border-color: "#3d342e"
+      ha-card-border-width: "1px"
+      ha-card-border-radius: "18px"
+      ha-card-box-shadow: "none"
+
+      # Typography
+      primary-text-color: "#f3ece2"
+      secondary-text-color: "#b8ada0"
+      disabled-text-color: "#7a7066"
+      text-primary-color: "#1a0f0a"
+      text-accent-color: "#1a0f0a"
+
+      # Dividers & borders
+      divider-color: "#3d342e"
+      outline-color: "#3d342e"
+
+      # Accents & interactive states
+      primary-color: "#ff7a59"
+      accent-color: "#ff7a59"
+      state-active-color: "#ff7a59"
+      switch-checked-button-color: "#ff7a59"
+      switch-checked-track-color: "#6b382a"
+      switch-unchecked-button-color: "#b8ada0"
+      switch-unchecked-track-color: "#3d342e"
+
+      # Semantic calendar / status tags
+      info-color: "#5fd0c0"
+      success-color: "#5fd0c0"
+      warning-color: "#ff7a59"
+      error-color: "#ff6b6b"
+
+      # Navigation & chrome
+      app-header-background-color: "#0c0a09"
+      app-header-text-color: "#f3ece2"
+      sidebar-background-color: "#0c0a09"
+      sidebar-text-color: "#f3ece2"
+      sidebar-icon-color: "#b8ada0"
+      sidebar-selected-text-color: "#ff7a59"
+      sidebar-selected-icon-color: "#ff7a59"
+      mdc-theme-primary: "#ff7a59"
+      mdc-theme-surface: "#241e1b"
+      mdc-theme-on-primary: "#1a0f0a"
+      mdc-theme-on-surface: "#f3ece2"
